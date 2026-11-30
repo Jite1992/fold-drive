@@ -1,17 +1,17 @@
 {
-  "updated": "2026-11-01",
-  "month": "November 2026",
-  "source": "https://www.arabianbusiness.com/business/retail/uae-petrol-prices-november-2026 (confirmed by blog.oneclickdrive.com and dubicars.com)",
+  "updated": "2026-12-01",
+  "month": "December 2026",
+  "source": "https://blog.oneclickdrive.com/uae-petrol-price-december-2026/ (confirmed by https://www.brothersgas.com/uae-fuel-prices-december-2026/)",
   "grades": {
+    "Super 98": 3.28,
+    "Special 95": 3.16,
+    "E-Plus 91": 3.09,
+    "Diesel": 4.24
+  },
+  "previous": {
     "Super 98": 4.16,
     "Special 95": 4.04,
     "E-Plus 91": 3.97,
     "Diesel": 4.75
-  },
-  "previous": {
-    "Super 98": 4.4,
-    "Special 95": 4.28,
-    "E-Plus 91": 4.21,
-    "Diesel": 4.8
   }
 }
